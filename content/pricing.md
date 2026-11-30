@@ -83,9 +83,10 @@ Please reach out to us at [sales@daacs.net](mailto:sales@daacs.net) for any ques
             <div class="pricing-card card h-100 p-4">
                 <div class="card-body text-center">
                     <h5 class="text-muted text-uppercase mb-3">Institution</h5>
-                    <h2 class="display-4 fw-bold mb-4">$20,000 / year</h2>
+                    <h2 class="display-4 fw-bold mb-4">Starting at $10,000 / year</h2>
                     <p class="text-muted mb-4">Custom DAACS instance for institutions</p>
                     <ul class="list-unstyled feature-list mb-4">
+                    	<li>for up to 2,000 students<sup>1</sup><br/>$15,000 for up to 5,000 students<br/>$20,000 unlimited students</li>
                         <li>All the classroom features</li>
                         <li>Custom DAACS instance with your branding</li>
                         <li>Unlimited access for all your students</li>
@@ -101,3 +102,5 @@ Please reach out to us at [sales@daacs.net](mailto:sales@daacs.net) for any ques
     </div>
 </div>
 <br/><br/>
+
+<sup>1.</sup> Based on IPEDS reported undergraduate enrollment.
